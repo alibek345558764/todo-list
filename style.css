@@ -1,0 +1,138 @@
+/* Umumiy sozlamalar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 50px;
+  color: #fff;
+}
+
+/* Input */
+#task {
+  width: 300px;
+  padding: 12px 20px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transition: all 0.4s ease;
+  margin-bottom: 15px;
+}
+
+#task:focus {
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 0 15px #6c63ff;
+}
+
+/* Add va Clear All tugmalari ustma-ust */
+#add_btn, #cleare {
+  width: 150px;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 10px;
+  transition: all 0.3s ease;
+  display: block; /* ustma-ust qilish uchun */
+}
+
+#add_btn {
+  background: linear-gradient(45deg, #ff6ec4, #7873f5);
+  color: #fff;
+}
+
+#add_btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #ff6ec4;
+}
+
+#cleare {
+  background: linear-gradient(45deg, #f7971e, #ffd200);
+  color: #fff;
+}
+
+#cleare:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #ffd200;
+}
+
+/* Tasklar ro'yxati */
+#list {
+  list-style: none;
+  margin-top: 20px;
+  width: 350px;
+}
+
+/* Task elementi */
+#list li {
+  position: relative;
+  background: linear-gradient(135deg, #ff6ec4, #7873f5);
+  padding: 15px 20px;
+  border-radius: 25px;
+  margin-bottom: 15px;
+  color: #fff;
+  font-weight: 500;
+  font-size: 16px;
+  display: flex;
+  justify-content: space-between; /* tugmalar task oxirida */
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s ease, transform 0.3s ease;
+}
+
+#list li:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Task completed */
+#list li.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+  background: linear-gradient(135deg, #555, #222);
+}
+
+/* Taskdagi buttonlar */
+#list li button {
+  margin-left: 8px;
+  padding: 6px 12px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+#list li button.edit {
+  background: #00d4ff;
+  color: #000;
+}
+
+#list li button.edit:hover {
+  background: #00aaff;
+  transform: scale(1.1);
+}
+
+#list li button.delete {
+  background: #ff2e63;
+  color: #fff;
+}
+
+#list li button.delete:hover {
+  background: #d1003f;
+  transform: scale(1.1);
+}
